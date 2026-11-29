@@ -38,7 +38,8 @@ class MainActivity : FlutterActivity() {
                     pendingContent = call.argument<String>("content") ?: ""
                     val intent = Intent(Intent.ACTION_CREATE_DOCUMENT).apply {
                         addCategory(Intent.CATEGORY_OPENABLE)
-                        type = "application/json"
+                        // JSON for the book, text/csv for the spreadsheet export (1.3).
+                        type = call.argument<String>("mime") ?: "application/json"
                         putExtra(Intent.EXTRA_TITLE, call.argument<String>("name") ?: "ledger.json")
                     }
                     startActivityForResult(intent, reqSave)

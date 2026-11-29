@@ -33,7 +33,8 @@ Open the APK on the phone and allow installing from your browser or file manager
 ## What you get
 
 - **Simple or Accountant mode**: say "Expense, 300, taxi, cash" or pick the debit and credit yourself.
-- **Journal, Ledger, Reports**: the month by day, one account with its running balance, trial balance, 6-month comparison, budgets.
+- **Journal, Ledger, Reports**: the month by day, one account with its running balance, trial balance, income statement, balance sheet, 6-month comparison, budgets.
+- **Account numbers** (classes 1–7 of the French / Mauritanian chart of accounts) and **CSV export** for spreadsheets.
 - **Opening balances**, **monthly budgets**, **demo data** to try before starting clean.
 - **4 home screens**: Overview, Editorial, T-account, Pebbles.
 - **6 themes**: Organic (light / dark), Cappuccino, AMOLED Black, Arctic, Sahara, Sakura — each with its own fonts.

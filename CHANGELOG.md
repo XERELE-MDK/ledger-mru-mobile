@@ -7,6 +7,8 @@ The three repositories ([rust](https://github.com/XERELE-MDK/ledger-mru-rust), [
 
 ## [Unreleased]
 
+### Added
+- The save dialog takes the file type from the app (`text/csv` for the new CSV export of ledger-mru-flutter).
 ### Changed
 - Documentation and README are now in English.
 

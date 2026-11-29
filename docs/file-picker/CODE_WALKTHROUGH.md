@@ -6,7 +6,7 @@
 
 | Method | Answer | Dialog |
 |---|---|---|
-| `save(name, content)` | `true`, or `false` if cancelled | `ACTION_CREATE_DOCUMENT` |
+| `save(name, content, mime)` | `true`, or `false` if cancelled | `ACTION_CREATE_DOCUMENT`; `mime` (default `application/json`, `text/csv` for the CSV export) sets the file type |
 | `open()` | the text, or `null` if cancelled | `ACTION_OPEN_DOCUMENT` |
 
 - A second call while a dialog is open is refused (`busy`).
