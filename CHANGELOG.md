@@ -8,6 +8,7 @@ The three repositories ([rust](https://github.com/XERELE-MDK/ledger-mru-rust), [
 ## [Unreleased]
 
 ### Added
+- **Internet permission**, used only to download exchange rates for the new currency accounts of ledger-mru-flutter. Nothing from the ledger is sent. CI and `tools/build_apks.sh` now allow this permission and no other ([doc](docs/privacy/FUNCTIONALITY.md)).
 - The save dialog takes the file type from the app (`text/csv` for the new CSV export of ledger-mru-flutter).
 - New launcher **icon**: open ledger with a bar chart and the Gamunitz badge, PNG adaptive icon and a separate monochrome layer for themed icons ([doc](docs/icon/FUNCTIONALITY.md)).
 ### Changed

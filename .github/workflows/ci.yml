@@ -23,8 +23,11 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get --enforce-lockfile
-      - name: Permissions stay minimal
-        run: "! grep -rn 'uses-permission' android/app/src/main/AndroidManifest.xml"
+      - name: Permissions stay minimal (Internet only, for exchange rates)
+        run: |
+          perms=$(grep -o 'uses-permission[^>]*' android/app/src/main/AndroidManifest.xml)
+          echo "$perms"
+          [ "$perms" = 'uses-permission android:name="android.permission.INTERNET"/' ]
       - run: flutter test
       - run: flutter build apk --release --split-per-abi
       - name: APK for checking only (throwaway key, cannot update an installed app)

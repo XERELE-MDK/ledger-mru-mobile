@@ -1,4 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Only to download exchange rates (EUR, USD, JPY in MRU) when asked.
+         Nothing from the ledger is ever sent. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:label="Ledger"
         android:name="${applicationName}"

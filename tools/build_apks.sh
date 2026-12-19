@@ -25,7 +25,9 @@ for a in dist/*.apk; do
   badging=$("$bt/aapt2" dump badging "$a" 2>/dev/null || true)
   [[ $badging == *"versionName='$ver'"* ]] || { echo "$a: wrong version" >&2; exit 1; }
   perms=$("$bt/aapt2" dump permissions "$a" 2>/dev/null || true)
-  [[ $perms != *android.permission.INTERNET* ]] || { echo "$a: asks for Internet" >&2; exit 1; }
+  # Internet (exchange rates) is the only system permission allowed.
+  extra=$(grep -o "name='android\.permission\.[A-Z_]*'" <<<"$perms" | grep -v "INTERNET'" || true)
+  [[ -z $extra ]] || { echo "$a: unexpected permission $extra" >&2; exit 1; }
 done
 (cd dist && sha256sum -- *.apk > SHA256SUMS)
 "$bt/apksigner" verify --print-certs dist/*-universal.apk 2>/dev/null | grep -E 'DN|SHA-256' | head -2

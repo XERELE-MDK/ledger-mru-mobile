@@ -6,7 +6,7 @@
 
 **Personal bookkeeping in Mauritanian ouguiya (MRU), on your phone.** Real double-entry accounting behind a Simple mode. Android 7.0 or newer.
 
-No account, no server, and **no Internet permission**: the app cannot send your data anywhere.
+No account, no server. The only permission is **Internet, for exchange rates**: your data is never sent anywhere.
 
 <p>
   <img src="https://raw.githubusercontent.com/XERELE-MDK/ledger-mru-flutter/main/docs/images/overview.png" width="180" alt="Overview home screen">
@@ -48,7 +48,7 @@ Every feature is documented in [ledger-mru-flutter/docs](https://github.com/XERE
 
 | | |
 |---|---|
-| Network | none: the release APK declares **no permission at all**, and CI checks it |
+| Network | only to download exchange rates (EUR, USD, JPY), nothing is sent; Internet is the **only permission**, and CI checks it |
 | Account, ads, analytics | none |
 | Where data lives | the app's private storage, plain JSON; plus the export file and sync folder you choose |
 | Backup | Android may include the data in your Google backup if you turned it on |
