@@ -9,6 +9,7 @@ The three repositories ([rust](https://github.com/XERELE-MDK/ledger-mru-rust), [
 
 ### Added
 - The save dialog takes the file type from the app (`text/csv` for the new CSV export of ledger-mru-flutter).
+- New launcher **icon**: open ledger with a bar chart and the Gamunitz badge, PNG adaptive icon and a separate monochrome layer for themed icons ([doc](docs/icon/FUNCTIONALITY.md)).
 ### Changed
 - Documentation and README are now in English.
 
