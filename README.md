@@ -1,4 +1,6 @@
-# Ledger MRU — Android
+# Daftar — Android
+
+*Formerly **Ledger MRU**: renamed in 1.4, when other currencies arrived. Repositories, file names and the Android package keep the old name, so updates and sync keep working.*
 
 [![CI](https://github.com/XERELE-MDK/ledger-mru-mobile/actions/workflows/ci.yml/badge.svg)](https://github.com/XERELE-MDK/ledger-mru-mobile/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/XERELE-MDK/ledger-mru-mobile)](https://github.com/XERELE-MDK/ledger-mru-mobile/releases/latest)
@@ -53,7 +55,7 @@ Every feature is documented in [ledger-mru-flutter/docs](https://github.com/XERE
 | Where data lives | the app's private storage, plain JSON; plus the export file and sync folder you choose |
 | Backup | Android may include the data in your Google backup if you turned it on |
 
-## The Ledger MRU family
+## The Daftar family
 
 | Repository | What | For |
 |---|---|---|

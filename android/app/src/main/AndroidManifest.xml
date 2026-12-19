@@ -3,7 +3,7 @@
          Nothing from the ledger is ever sent. -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="Ledger"
+        android:label="Daftar"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

@@ -25,7 +25,7 @@ The three repositories move forward with **the same number**. A release may brin
 1. The number comes from the shared `pubspec.yaml`: point `app/` at the wanted tag.
 2. Write the `## [X.Y.Z] — date` section of `CHANGELOG.md`.
 3. Check: `tools/release_notes.sh X.Y.Z` (fails if the numbers do not match).
-4. Commit, then tag: `git tag -a vX.Y.Z -m "Ledger MRU X.Y.Z"` and `git push --follow-tags`.
+4. Commit, then tag: `git tag -a vX.Y.Z -m "Daftar X.Y.Z"` and `git push --follow-tags`.
 5. `tools/build_apks.sh` builds the 4 signed APKs, then `gh release create` publishes them.
 
 Order across repositories: **flutter**, then **mobile** (which points to it), **rust** on its own.
